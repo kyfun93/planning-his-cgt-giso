@@ -58,6 +58,8 @@ const COLLEAGUES = [
     { id: "demba_semega", name: "Demba SEMEGA" },
     { id: "eric_turban", name: "Éric TURBAN" },
     { id: "fabrice_keller", name: "Fabrice KELLER" },
+    { id: "frederique_ogel", name: "Frédérique OGEL" },
+    { id: "guillaume_devez", name: "Guillaume DEVEZ" },
     { id: "jeanrene_morvan", name: "Jean-René MORVAN" },
     { id: "jerome_godefroy", name: "Jérôme GODEFROY" },
     { id: "lamini_magassa", name: "Lamini MAGASSA" },
