@@ -318,6 +318,30 @@
     flex-direction: column;
     gap: 0.5rem;
   }
+
+  /* Beaucoup de HIS le même jour : la liste défile, titre et boutons restent visibles. */
+  #dayModal .pk-modal-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    max-height: min(92vh, 92dvh);
+    overflow: hidden;
+  }
+
+  #dayModal .pk-modal-header,
+  #dayModal .pk-modal-footer {
+    flex-shrink: 0;
+  }
+
+  #dayModal .pk-slots-list {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+    padding-right: 0.15rem;
+  }
   
   .pk-slot-card {
     background: var(--bg-panel-alt);
@@ -795,7 +819,8 @@
     }
     
     .pk-modal-add-slot,
-    .pk-modal-scrollable {
+    .pk-modal-scrollable,
+    #dayModal .pk-modal-content {
       width: 100%;
       max-width: 100%;
       height: 100vh;
@@ -849,11 +874,27 @@
       font-size: 1rem;
     }
 
+    #dayModal .pk-modal-header,
     .pk-modal-scrollable .pk-modal-header {
       flex-shrink: 0;
       padding: 1rem 1rem 0.8rem;
       margin: 0;
       border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+    }
+
+    #dayModal .pk-slots-list {
+      padding: 1rem;
+      padding-bottom: 1rem;
+    }
+
+    #dayModal .pk-modal-footer {
+      position: relative;
+      flex-shrink: 0;
+      margin: 0;
+      padding: 1rem;
+      padding-bottom: max(1rem, env(safe-area-inset-bottom));
+      border-top: 1px solid rgba(0, 229, 255, 0.2);
+      background: var(--bg-panel);
     }
 
     .pk-modal-scrollable .pk-modal-header h2 {
