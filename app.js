@@ -51,6 +51,7 @@ const DEMO_YEAR_STR = String(DEMO_YEAR);
 
 const COLLEAGUES = [
     { id: "andre_bazin", name: "André BAZIN" },
+    { id: "anthonin_sissoko", name: "Anthonin SISSOKO" },
     { id: "aurelien_cance", name: "Aurélien CANCE" },
     { id: "benjamin_brouchet", name: "Benjamin BROUCHET" },
     { id: "cedric_painot", name: "Cédric PAINOT" },
